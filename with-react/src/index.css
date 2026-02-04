@@ -1,0 +1,11 @@
+.outer {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner {
+  border: 2px solid black;
+  padding: 20px;
+}
